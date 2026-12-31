@@ -1,0 +1,578 @@
+{
+ "v": 2,
+ "atualizado": "2026-12-29 02:06",
+ "conjuntos": [
+  {
+   "nome": "A",
+   "destinos": [
+    {
+     "iata": "AJU",
+     "cidade": "Aracaju",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "AUX",
+     "cidade": "Araguaina / Carolina",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "BEL",
+     "cidade": "Belem",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "AFL",
+     "cidade": "Alta Floresta",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "BVB",
+     "cidade": "Boa Vista",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "IMP",
+     "cidade": "Imperatriz Tocantins",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "PMW",
+     "cidade": "Palmas",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "STM",
+     "cidade": "Santarem Alter do Chao",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "SLZ",
+     "cidade": "SÃ£o Luis",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "PHB",
+     "cidade": "Parnaiba",
+     "pais": "Brazil"
+    }
+   ]
+  },
+  {
+   "nome": "B",
+   "destinos": [
+    {
+     "iata": "BPS",
+     "cidade": "Porto Seguro",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "FEN",
+     "cidade": "Fernando De Noronha",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "IOS",
+     "cidade": "Ilheus",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "JJD",
+     "cidade": "Jericoacoara",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "JPA",
+     "cidade": "Joao Pessoa",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "MAO",
+     "cidade": "Manaus",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "MCZ",
+     "cidade": "Maceio",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "NAT",
+     "cidade": "Natal",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "REC",
+     "cidade": "Recife",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "SSA",
+     "cidade": "Salvador",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "FOR",
+     "cidade": "Fortaleza",
+     "pais": "Brazil"
+    }
+   ]
+  },
+  {
+   "nome": "C",
+   "destinos": [
+    {
+     "iata": "BYO",
+     "cidade": "Bonito",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "CAC",
+     "cidade": "Cascavel Foz Ig",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "CFB",
+     "cidade": "Cabo Frio",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "CGB",
+     "cidade": "Cuiaba",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "CGR",
+     "cidade": "Campo Grande",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "CLV",
+     "cidade": "Caldas Novas",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "CNF",
+     "cidade": "Belo Horizonte",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "IGU",
+     "cidade": "Iguassu Falls",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "IZA",
+     "cidade": "Juiz de Fora / Goianá",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "SJP",
+     "cidade": "Sao Jose Do Rio Preto",
+     "pais": "Brazil"
+    }
+   ]
+  },
+  {
+   "nome": "D",
+   "destinos": [
+    {
+     "iata": "CWB",
+     "cidade": "Curitiba",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "CXJ",
+     "cidade": "Caxias Do Sul",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "FLN",
+     "cidade": "Florianopolis",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "JJG",
+     "cidade": "Jaguaruna Urubici",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "JOI",
+     "cidade": "Joinville (perto NVT)",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "NVT",
+     "cidade": "Navegantes",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "POA",
+     "cidade": "Porto Alegre",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "XAP",
+     "cidade": "Chapeco (Ametista)",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "SDU",
+     "cidade": "Rio De Janeiro",
+     "pais": "Brazil"
+    },
+    {
+     "iata": "BSB",
+     "cidade": "Brasília",
+     "pais": "Brazil"
+    }
+   ]
+  },
+  {
+   "nome": "E",
+   "destinos": [
+    {
+     "iata": "TPA",
+     "cidade": "Tampa",
+     "pais": "United States"
+    },
+    {
+     "iata": "MCO",
+     "cidade": "Orlando",
+     "pais": "United States"
+    },
+    {
+     "iata": "MIA",
+     "cidade": "Miami",
+     "pais": "United States"
+    },
+    {
+     "iata": "JFK",
+     "cidade": "New York",
+     "pais": "United States"
+    },
+    {
+     "iata": "YYZ",
+     "cidade": "Toronto",
+     "pais": "Canada"
+    },
+    {
+     "iata": "YUL",
+     "cidade": "Montreal",
+     "pais": "Canada"
+    },
+    {
+     "iata": "AUS",
+     "cidade": "Austin",
+     "pais": "United States"
+    },
+    {
+     "iata": "RDU",
+     "cidade": "Raleigh/Durham",
+     "pais": "United States"
+    },
+    {
+     "iata": "BOS",
+     "cidade": "Boston",
+     "pais": "United States"
+    },
+    {
+     "iata": "WAS",
+     "cidade": "",
+     "pais": "Unknown"
+    },
+    {
+     "iata": "BWI",
+     "cidade": "Baltimore",
+     "pais": "United States"
+    }
+   ]
+  },
+  {
+   "nome": "F",
+   "destinos": [
+    {
+     "iata": "LAS",
+     "cidade": "Las Vegas",
+     "pais": "United States"
+    },
+    {
+     "iata": "LAX",
+     "cidade": "Los Angeles",
+     "pais": "United States"
+    },
+    {
+     "iata": "SFO",
+     "cidade": "San Francisco",
+     "pais": "United States"
+    },
+    {
+     "iata": "DTW",
+     "cidade": "Detroit",
+     "pais": "United States"
+    },
+    {
+     "iata": "SAN",
+     "cidade": "San Diego",
+     "pais": "United States"
+    },
+    {
+     "iata": "SLC",
+     "cidade": "Salt Lake City",
+     "pais": "United States"
+    },
+    {
+     "iata": "YYJ",
+     "cidade": "Victoria",
+     "pais": "Canada"
+    },
+    {
+     "iata": "YYC",
+     "cidade": "Calgary",
+     "pais": "Canada"
+    },
+    {
+     "iata": "YEG",
+     "cidade": "Edmonton",
+     "pais": "Canada"
+    },
+    {
+     "iata": "YVR",
+     "cidade": "Richmond",
+     "pais": "Canada"
+    }
+   ]
+  },
+  {
+   "nome": "G",
+   "destinos": [
+    {
+     "iata": "USH",
+     "cidade": "Ushuaia",
+     "pais": "Argentina"
+    },
+    {
+     "iata": "RGA",
+     "cidade": "Rio Grande (Ushuaia)",
+     "pais": "Argentina"
+    },
+    {
+     "iata": "PNT",
+     "cidade": "Puerto Natales (SUL)",
+     "pais": "Chile"
+    },
+    {
+     "iata": "FTE",
+     "cidade": "El Calafate",
+     "pais": "Argentina"
+    },
+    {
+     "iata": "MHC",
+     "cidade": "Castro ChiloÃ© (SUL)",
+     "pais": "Chile"
+    },
+    {
+     "iata": "PMC",
+     "cidade": "Puerto Montt (SUL)",
+     "pais": "Chile"
+    },
+    {
+     "iata": "BRC",
+     "cidade": "San Carlos De Bariloche",
+     "pais": "Argentina"
+    },
+    {
+     "iata": "ZOS",
+     "cidade": "Osorno St Martin de los (SUL)",
+     "pais": "Chile"
+    },
+    {
+     "iata": "CJC",
+     "cidade": "Calama (Atacama)",
+     "pais": "Chile"
+    },
+    {
+     "iata": "COR",
+     "cidade": "Cordoba (NOR)",
+     "pais": "Argentina"
+    },
+    {
+     "iata": "SCL",
+     "cidade": "Santiago",
+     "pais": "Chile"
+    }
+   ]
+  },
+  {
+   "nome": "H",
+   "destinos": [
+    {
+     "iata": "PTY",
+     "cidade": "Panama City",
+     "pais": "Panama"
+    },
+    {
+     "iata": "CTG",
+     "cidade": "Cartagena",
+     "pais": "Colombia"
+    },
+    {
+     "iata": "AUA",
+     "cidade": "Aruba",
+     "pais": "Aruba"
+    },
+    {
+     "iata": "CUR",
+     "cidade": "Curacao",
+     "pais": "Curacao"
+    },
+    {
+     "iata": "BON",
+     "cidade": "Kralendijk",
+     "pais": "Caribbean Netherlands"
+    },
+    {
+     "iata": "ADZ",
+     "cidade": "San Andres Island",
+     "pais": "Colombia"
+    },
+    {
+     "iata": "PUJ",
+     "cidade": "Higuey",
+     "pais": "Dominican Republic"
+    },
+    {
+     "iata": "SJO",
+     "cidade": "San José",
+     "pais": "Costa Rica"
+    },
+    {
+     "iata": "GUA",
+     "cidade": "Guatemala City",
+     "pais": "Guatemala"
+    },
+    {
+     "iata": "SAL",
+     "cidade": "San Salvador",
+     "pais": "El Salvador"
+    },
+    {
+     "iata": "CAN",
+     "cidade": "Guangzhou",
+     "pais": "China"
+    }
+   ]
+  },
+  {
+   "nome": "I",
+   "destinos": [
+    {
+     "iata": "MAD",
+     "cidade": "Madrid",
+     "pais": "Spain"
+    },
+    {
+     "iata": "LIS",
+     "cidade": "Lisbon",
+     "pais": "Portugal"
+    },
+    {
+     "iata": "BCN",
+     "cidade": "Barcelona",
+     "pais": "Spain"
+    },
+    {
+     "iata": "CDG",
+     "cidade": "Paris",
+     "pais": "France"
+    },
+    {
+     "iata": "FRA",
+     "cidade": "Frankfurt",
+     "pais": "Germany"
+    },
+    {
+     "iata": "LHR",
+     "cidade": "London",
+     "pais": "United Kingdom"
+    },
+    {
+     "iata": "FCO",
+     "cidade": "Rome",
+     "pais": "Italy"
+    },
+    {
+     "iata": "MXP",
+     "cidade": "Milan",
+     "pais": "Italy"
+    },
+    {
+     "iata": "BRU",
+     "cidade": "Brussels",
+     "pais": "Belgium"
+    },
+    {
+     "iata": "AMS",
+     "cidade": "Amsterdam",
+     "pais": "Netherlands"
+    },
+    {
+     "iata": "GVA",
+     "cidade": "Geneva",
+     "pais": "Switzerland"
+    }
+   ]
+  }
+ ],
+ "destinos": [
+  {
+   "iata": "AJU",
+   "cidade": "Aracaju",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "AUX",
+   "cidade": "Araguaina / Carolina",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "BEL",
+   "cidade": "Belem",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "AFL",
+   "cidade": "Alta Floresta",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "BVB",
+   "cidade": "Boa Vista",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "IMP",
+   "cidade": "Imperatriz Tocantins",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "PMW",
+   "cidade": "Palmas",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "STM",
+   "cidade": "Santarem Alter do Chao",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "SLZ",
+   "cidade": "SÃ£o Luis",
+   "pais": "Brazil"
+  },
+  {
+   "iata": "PHB",
+   "cidade": "Parnaiba",
+   "pais": "Brazil"
+  }
+ ]
+}
